@@ -2,9 +2,9 @@
 
 Diagram exported with `archify export-svg … --theme both --preset classic` (shadcn/Geist fork).
 
-## Theme-aware (`<picture>`)
+## Theme-aware (`<picture>`, absolute wiki paths)
 
-<a href="images/web-app-light.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="images/web-app-dark.svg"><img alt="Sample web app architecture" src="images/web-app-light.svg"></picture></a>
+<a href="/szymon6/archify-wiki-render-test/wiki/images/web-app-light.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="/szymon6/archify-wiki-render-test/wiki/images/web-app-dark.svg"><img alt="Sample web app architecture" src="/szymon6/archify-wiki-render-test/wiki/images/web-app-light.svg"></picture></a>
 
 ## Plain image, light
 
